@@ -1,12 +1,14 @@
 import os
 
-ENTRY = """Libre-Inspired Kitchen Perfume (30 g)
-Original inspired-by, not proprietary. 6.00 g concentrate (20%) + 24.00 g perfumer's alcohol = 30.00 g spray.
-Top: lavender oil 0.90 g, mandarin oil 0.60 g, blackcurrant accord 0.30 g, petitgrain oil 0.20 g.
-Heart: orange blossom absolute 1.00 g, jasmine absolute 0.60 g, lavender absolute 0.50 g.
-Base: musk accord 0.70 g, vanilla absolute 0.60 g, cedar oil 0.40 g, ambergris accord 0.20 g.
-Check: 2.00+2.10+1.90=6.00 g. Tare a beaker on a 0.01 g scale; add base, heart, then top dropwise (pipette). Stir 1 min, add alcohol slowly, stir, dark spray bottle. Label start date; macerate 14 days cool/dark, shake every 2-3 days, rest 2 days.
-Safety: patch-test inner elbow 24 h; stop if irritated. Avoid eyes/broken skin and flame."""
+ENTRY = """Libre Kitchen Perfume (30 g)
+Original inspired-by—lavender–orange blossom core; mandarin/blackcurrant sparkle; vanilla–musk–cedar drydown.
+Grams: 6.00 concentrate + 24.00 perfumer alcohol = 30.00 (20%).
+Top: lavender oil .90, mandarin oil .60, blackcurrant acc. .30, petitgrain oil .20.
+Heart: orange blossom abs. 1.00, jasmine abs. .60, lavender abs. .50.
+Base: musk acc. .70, vanilla abs. .60, cedar oil .40, ambergris acc. .20.
+2.00+2.10+1.90=6.00. Tare beaker, 0.01 g scale; weigh base→heart→top dropwise at target. Overshoot? Note it, don't scoop; alcohol=concentrate×4 (20%).
+Stir 1 min, add alcohol slowly, spray bottle, label date. Macerate 14 d cool/dark, shake each 2–3 d, rest 2 d; judge on skin day 16+.
+Safety—patch-test elbow 24 h; stop if irritated. Avoid eyes/broken skin/flame."""
 
 assert 1 <= len(ENTRY) <= 800, len(ENTRY)
 
