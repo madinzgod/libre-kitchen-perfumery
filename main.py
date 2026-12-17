@@ -1,14 +1,14 @@
 import os
 
-ENTRY = """Libre Kitchen Perfume (30 g)
-Original inspired-by—lavender–orange blossom core; mandarin/blackcurrant sparkle; vanilla–musk–cedar drydown.
-Grams: 6.00 concentrate + 24.00 perfumer alcohol = 30.00 (20%).
-Top: lavender oil .90, mandarin oil .60, blackcurrant acc. .30, petitgrain oil .20.
-Heart: orange blossom abs. 1.00, jasmine abs. .60, lavender abs. .50.
-Base: musk acc. .70, vanilla abs. .60, cedar oil .40, ambergris acc. .20.
-2.00+2.10+1.90=6.00. Tare beaker, 0.01 g scale; weigh base→heart→top dropwise at target. Overshoot? Note it, don't scoop; alcohol=concentrate×4 (20%).
-Stir 1 min, add alcohol slowly, spray bottle, label date. Macerate 14 d cool/dark, shake each 2–3 d, rest 2 d; judge on skin day 16+.
-Safety—patch-test elbow 24 h; stop if irritated. Avoid eyes/broken skin/flame."""
+ENTRY = """Inspired-by Libre, 30 g
+Original lavender-orange blossom core, vanilla-musk drydown.
+Top: lavender oil 0.90 g, mandarin oil 0.60 g, blackcurrant acc. 0.30 g, petitgrain oil 0.20 g
+Heart: orange blossom abs. 1.00 g, jasmine abs. 0.60 g, lavender abs. 0.50 g
+Base: musk acc. 0.70 g, vanilla abs. 0.60 g, cedar oil 0.40 g, ambergris acc. 0.20 g
+2.00+2.10+1.90=6.00 g; 6.00+24.00 g perfumer alcohol=30.00 g (20%).
+Tare beaker, 0.01 g scale; add base>heart>top dropwise. Overshoot: note, don't scoop; alcohol=concentrate x4.
+Stir 1 min; add alcohol slowly; bottle+label. Macerate 14 d cool/dark, shake every 2-3 d, rest 2 d, judge day 16+.
+Safety: patch-test elbow 24 h; stop if irritated; avoid eyes/broken skin/flame."""
 
 assert 1 <= len(ENTRY) <= 800, len(ENTRY)
 
