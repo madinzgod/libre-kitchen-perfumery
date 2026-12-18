@@ -1,13 +1,13 @@
 import os
 
-ENTRY = """Libre-inspired perfume, original blend, one 30g bottle
-Top: lavender oil 1.0g, mandarin oil 0.6g, blackcurrant accord 0.3g, petitgrain oil 0.2g
-Heart: orange blossom absolute 1.1g, jasmine absolute 0.3g, lavender absolute 0.6g
-Base: musk accord 0.6g, vanilla absolute 0.7g, cedar oil 0.4g, ambergris accord 0.2g
-Concentrate 6g + perfumer's alcohol 24g = 30g (20%).
-1) Glass on 0.01g scale, tare. Add base, heart, top, taring between each. Overshot? Note it, never scoop out; alcohol = 4x concentrate.
-2) Stir 1 min, add alcohol slowly, stir, funnel into bottle, label date.
-3) Macerate dark 14 days, shake every 2-3 days, rest 2 days: lavender-mandarin, then orange blossom, then vanilla-musk.
+ENTRY = """Libre-inspired perfume, original blend, one 50g bottle. Scent oils/accords (accord = ready blend), grams:
+Top: lavender 1.7g, mandarin 1.0g, blackcurrant 0.5g, petitgrain 0.3g
+Heart: orange blossom 1.8g, jasmine 0.5g, lavender 1.0g
+Base: musk 1.0g, vanilla 1.2g, cedar 0.7g, ambergris 0.3g
+Scent total 10.0g + perfumer's alcohol 40.0g = 50g (20%).
+1) Glass on 0.01g scale, press tare. Add base, heart, top; tare and tick off each. Overshot? Note real amount, never scoop out.
+2) Stir 1 min, add alcohol slowly, stir, funnel into spray bottle, label name+date.
+3) Macerate dark 14 days, shake every 2-3 days, rest 2 days. Test on paper: citrus-lavender, orange blossom-jasmine, vanilla-musk-cedar.
 Safety: patch-test inside elbow 24h; stop if itchy/red. Avoid eyes, broken skin, flame."""
 
 assert 1 <= len(ENTRY) <= 800, len(ENTRY)
